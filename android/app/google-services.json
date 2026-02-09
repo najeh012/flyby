@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "67963117417",
+    "project_id": "flyby-ce393",
+    "storage_bucket": "flyby-ce393.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:67963117417:android:8b2eb76745419c3a6267f8",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjiE5kfXU9x0dk__MsY8cb5n4lvm3MvJU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:67963117417:android:3bbb0e5b55d89c296267f8",
+        "android_client_info": {
+          "package_name": "flyby.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjiE5kfXU9x0dk__MsY8cb5n4lvm3MvJU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
